@@ -44,7 +44,7 @@
     - Fluid Monster
     - Head
         - Face
-        - [Eyeball](docs/Character/Eye%20Ball.md)
+        - [Eyeball](Eye%20Ball)
         - Eyelash
         - Leap
         - Hair
